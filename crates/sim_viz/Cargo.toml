@@ -4,3 +4,10 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
+# Connect our three internal crates
+sim_core = { path = "../sim_core" }
+sim_hydro = { path = "../sim_hydro" }
+sim_gnc = { path = "../sim_gnc" }
+
+# This adds the 2D graphics window engine so we can draw shapes and colours
+macroquad = "0.4"

@@ -4,3 +4,5 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
+# Connects the maths and coordinate tools from sim_core
+sim_core = { path = "../sim_core"}
